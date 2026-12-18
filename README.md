@@ -13,7 +13,7 @@ MP3_AutoTagger/
 └── dist/
     └── MP3_AutoTagger.exe
 ```
-The system is ready to use!<br>
+The system is ready to use!<br><br>
 
 → If you wish to add changes to the interface, download the python file 'MP3_AutoTagger.py' (along with its icon 'MP3_AutoTagger.ico'):<br>
 

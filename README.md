@@ -8,15 +8,19 @@ Available in: **English**, **French**, **Spanish**, **Korean**, **Modern Greek**
 ## User:
 If you only wish to use the MP3_AutoTagger system, please download only 'MP3_AutoTagger.exe':<br>
 
-MP3_AutoTagger/<br>
-└── dist/<br>
-    └── MP3_AutoTagger.exe<br>
+```
+MP3_AutoTagger/
+└── dist/
+    └── MP3_AutoTagger.exe
+```
 
 If you wish to add changes to the interface, download the python file 'MP3_AutoTagger.py' (along with its icon 'MP3_AutoTagger.ico'):<br>
 
-MP3_AutoTagger/<br>
-├── MP3_AutoTagger.py<br>
-└── MP3_AutoTagger.ico<br>
+```
+MP3_AutoTagger/
+├── MP3_AutoTagger.py
+└── MP3_AutoTagger.ico
+```
 
 Then, in a Windows Powershell:<br>
 1- Navigate to the target directory<br>
@@ -65,14 +69,14 @@ The processing stages involve:<br>
 3- Placing the audio files in an organized environnement with directories such as:<br>
 
 ```
-Music/<br>
-├── Artist_1/<br>
-│   ├── Album_1/<br>
-│   │   ├── Song_1.mp3<br>
-│   │   └── Song_2.mp3<br>
-│   └── Album_2/<br>
-│       └── Song_1.mp3<br>
-└── Artist_2/<br>
-    └── Album_1/<br>
-        └── Song_1.mp3<br>
+Music/
+├── Artist_1/
+│   ├── Album_1/
+│   │   ├── Song_1.mp3
+│   │   └── Song_2.mp3
+│   └── Album_2/
+│       └── Song_1.mp3
+└── Artist_2/
+    └── Album_1/
+        └── Song_1.mp3
 ```

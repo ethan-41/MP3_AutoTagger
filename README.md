@@ -6,15 +6,16 @@ A tool to update audio metadata and reorganize files and directories automatical
 Available in: **English**, **French**, **Spanish**, **Korean**, **Modern Greek**<br>
 
 ## User
-If you only wish to use the MP3_AutoTagger system, please download only 'MP3_AutoTagger.exe':<br>
+→ If you only wish to use the MP3_AutoTagger system, please download only 'MP3_AutoTagger.exe':<br>
 
 ```
 MP3_AutoTagger/
 └── dist/
     └── MP3_AutoTagger.exe
 ```
+The system is ready to use!<br>
 
-If you wish to add changes to the interface, download the python file 'MP3_AutoTagger.py' (along with its icon 'MP3_AutoTagger.ico'):<br>
+→ If you wish to add changes to the interface, download the python file 'MP3_AutoTagger.py' (along with its icon 'MP3_AutoTagger.ico'):<br>
 
 ```
 MP3_AutoTagger/

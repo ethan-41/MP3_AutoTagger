@@ -24,7 +24,7 @@ Then, in a Windows Powershell:<br>
 `Set-ExecutionPolicy -Scope Process Bypass`<br><br>
 `.\.venv\Scripts\Activate.ps1`<br><br>
 `pyinstaller --onefile --windowed --clean --icon="MP3_AutoTagger.ico" --add-data="MP3_AutoTagger.ico;." --collect-all odf --collect-all mutagen --collect-all pandas --exclude-module pandas.tests --hidden-import pandas._libs.tslibs.base --hidden-import tkinter MP3_AutoTagger.py`<br><br>
--> This generates a new executable ('MP3_AutoTagger.exe') from the updated code<br>
+→ This generates a new executable ('MP3_AutoTagger.exe') from the updated code<br>
 
 ## Input - Audio file types:
 - .mp3
@@ -66,11 +66,11 @@ The processing stages involve:<br>
 
 Music/<br>
 ├── Artist_1/<br>
-│   ├── Album_1/<br>
-│   │   ├── Song_1.mp3<br>
-│   │   └── Song_2.mp3<br>
-│   └── Album_2/<br>
-│      └── Song_1.mp3<br>
+│<s><s><s>├── Album_1/<br>
+│<s><s><s>│<s><s><s>├── Song_1.mp3<br>
+│<s><s><s>│<s><s><s>└── Song_2.mp3<br>
+│<s><s><s>└── Album_2/<br>
+│<s><s><s><s><s><s>└── Song_1.mp3<br>
 └── Artist_2/<br>
-   └── Album_1/<br>
-       └── Song_1.mp3<br>
+<s><s><s>└── Album_1/<br>
+<s><s><s><s><s><s>└── Song_1.mp3<br>

@@ -3,26 +3,26 @@ MP3_AutoTagger – Audio metadata editor
 v1.0.0 ==> 18/12/26
 
 A tool to update audio metadata and reorganize files and directories automatically 
-Available in: English, French, Spanish, Korean, Modern Greek
+Available in: **English**, **French**, **Spanish**, **Korean**, **Modern Greek**
 
 ## User:
 If you only wish to use the MP3_AutoTagger system, please download only 'MP3_AutoTagger.exe'
-MP3_AutoTagger/
-└── dist/
-    └── MP3_AutoTagger.exe
+MP3_AutoTagger/<br>
+└── dist/<br>
+    └── MP3_AutoTagger.exe<br>
 
 If you wish to add changes to the interface, download the python file 'MP3_AutoTagger.py' (along with its icon 'MP3_AutoTagger.ico')
 
-MP3_AutoTagger/
-├── MP3_AutoTagger.py
-└── MP3_AutoTagger.ico
+MP3_AutoTagger/<br>
+├── MP3_AutoTagger.py<br>
+└── MP3_AutoTagger.ico<br>
 
 Then, in a Windows Powershell:
 1- Navigate to the target directory
 2- Recompile the executable with the following code lines:
-```Set-ExecutionPolicy -Scope Process Bypass```
-```.\.venv\Scripts\Activate.ps1```
-```pyinstaller --onefile --windowed --clean --icon="MP3_AutoTagger.ico" --add-data="MP3_AutoTagger.ico;." --collect-all odf --collect-all mutagen --collect-all pandas --exclude-module pandas.tests --hidden-import pandas._libs.tslibs.base --hidden-import tkinter MP3_AutoTagger.py```
+```Set-ExecutionPolicy -Scope Process Bypass```<br>
+```.\.venv\Scripts\Activate.ps1```<br>
+```pyinstaller --onefile --windowed --clean --icon="MP3_AutoTagger.ico" --add-data="MP3_AutoTagger.ico;." --collect-all odf --collect-all mutagen --collect-all pandas --exclude-module pandas.tests --hidden-import pandas._libs.tslibs.base --hidden-import tkinter MP3_AutoTagger.py```<br>
 -> This generates a new executable ('MP3_AutoTagger.exe') from the updated code
 
 ## Input - Audio file types:
@@ -64,13 +64,13 @@ The processing stages involve:
 2- Changing the metadata of the audio file to the metadata information given by the user (through an .ods file or within the interface)
 3- Placing the audio files in an organized environnement with directories such as:
 
-Music/
-├── Artist_1/
-│   ├── Album_1/
-│   │   ├── Song_1.mp3
-│   │   └── Song_2.mp3
-│   └── Album_2/
-│       └── Song_1.mp3
-└── Artist_2/
-    └── Album_1/
-        └── Song_1.mp3
+Music/<br>
+├── Artist_1/<br>
+│   ├── Album_1/<br>
+│   │   ├── Song_1.mp3<br>
+│   │   └── Song_2.mp3<br>
+│   └── Album_2/<br>
+│       └── Song_1.mp3<br>
+└── Artist_2/<br>
+    └── Album_1/<br>
+        └── Song_1.mp3<br>

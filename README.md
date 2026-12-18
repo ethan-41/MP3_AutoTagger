@@ -21,9 +21,9 @@ MP3_AutoTagger/<br>
 Then, in a Windows Powershell:<br>
 1- Navigate to the target directory<br>
 2- Recompile the executable with the following code lines:<br><br>
-```Set-ExecutionPolicy -Scope Process Bypass```<br><br>
-```.\.venv\Scripts\Activate.ps1```<br><br>
-```pyinstaller --onefile --windowed --clean --icon="MP3_AutoTagger.ico" --add-data="MP3_AutoTagger.ico;." --collect-all odf --collect-all mutagen --collect-all pandas --exclude-module pandas.tests --hidden-import pandas._libs.tslibs.base --hidden-import tkinter MP3_AutoTagger.py```<br><br>
+`Set-ExecutionPolicy -Scope Process Bypass`<br><br>
+`.\.venv\Scripts\Activate.ps1`<br><br>
+`pyinstaller --onefile --windowed --clean --icon="MP3_AutoTagger.ico" --add-data="MP3_AutoTagger.ico;." --collect-all odf --collect-all mutagen --collect-all pandas --exclude-module pandas.tests --hidden-import pandas._libs.tslibs.base --hidden-import tkinter MP3_AutoTagger.py`<br><br>
 -> This generates a new executable ('MP3_AutoTagger.exe') from the updated code<br>
 
 ## Input - Audio file types:
@@ -66,11 +66,11 @@ The processing stages involve:<br>
 
 Music/<br>
 ├── Artist_1/<br>
-│&Tab;├── Album_1/<br>
-│&Tab;│&Tab;├── Song_1.mp3<br>
-│&Tab;│&Tab;└── Song_2.mp3<br>
-│&Tab;└── Album_2/<br>
-│&Tab;&Tab;└── Song_1.mp3<br>
+│   ├── Album_1/<br>
+│   │   ├── Song_1.mp3<br>
+│   │   └── Song_2.mp3<br>
+│   └── Album_2/<br>
+│      └── Song_1.mp3<br>
 └── Artist_2/<br>
-&Tab;└── Album_1/<br>
-&Tab;&Tab;└── Song_1.mp3<br>
+   └── Album_1/<br>
+       └── Song_1.mp3<br>

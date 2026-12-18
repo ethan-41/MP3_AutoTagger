@@ -20,9 +20,9 @@ MP3_AutoTagger/
 Then, in a Windows Powershell:
 1- Navigate to the target directory
 2- Recompile the executable with the following code lines:
-`Set-ExecutionPolicy -Scope Process Bypass`
-`.\.venv\Scripts\Activate.ps1`
-`pyinstaller --onefile --windowed --clean --icon="MP3_AutoTagger.ico" --add-data="MP3_AutoTagger.ico;." --collect-all odf --collect-all mutagen --collect-all pandas --exclude-module pandas.tests --hidden-import pandas._libs.tslibs.base --hidden-import tkinter MP3_AutoTagger.py`
+```Set-ExecutionPolicy -Scope Process Bypass```
+```.\.venv\Scripts\Activate.ps1```
+```pyinstaller --onefile --windowed --clean --icon="MP3_AutoTagger.ico" --add-data="MP3_AutoTagger.ico;." --collect-all odf --collect-all mutagen --collect-all pandas --exclude-module pandas.tests --hidden-import pandas._libs.tslibs.base --hidden-import tkinter MP3_AutoTagger.py```
 -> This generates a new executable ('MP3_AutoTagger.exe') from the updated code
 
 ## Input - Audio file types:

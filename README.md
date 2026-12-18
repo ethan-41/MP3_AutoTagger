@@ -5,7 +5,7 @@ v1.0.0 ==> 18/12/26<br>
 A tool to update audio metadata and reorganize files and directories automatically.<br>
 Available in: **English**, **French**, **Spanish**, **Korean**, **Modern Greek**<br>
 
-## User:
+## User
 If you only wish to use the MP3_AutoTagger system, please download only 'MP3_AutoTagger.exe':<br>
 
 ```
@@ -30,7 +30,7 @@ Then, in a Windows Powershell:<br>
 `pyinstaller --onefile --windowed --clean --icon="MP3_AutoTagger.ico" --add-data="MP3_AutoTagger.ico;." --collect-all odf --collect-all mutagen --collect-all pandas --exclude-module pandas.tests --hidden-import pandas._libs.tslibs.base --hidden-import tkinter MP3_AutoTagger.py`<br><br>
 → This generates a new executable ('MP3_AutoTagger.exe') from the updated code<br>
 
-## Input - Audio file types:
+## Input - Audio file types
 - .mp3
 - .flac
 - .m4a
@@ -39,11 +39,11 @@ Then, in a Windows Powershell:<br>
 - .opus
 - .wav
 
-## Input - Metadata information:
+## Input - Metadata information
 - Through an .ods file
 - Directly within the interface
 
-## The .ods file must include following information (give one of this names to the columns):
+## The .ods file must include following information (give one of this names to the columns)
 - SONG TITLE = ["titre", "title", "morceau", "track", "song", "name"]
 - ARTIST NAME = ["artiste", "artist", "artists", "interprète", "interprete"]
 - ALBUM ARTIST NAME = ["album_artist", "album artist", "artiste de l'album", "albumartist"]
@@ -56,13 +56,13 @@ Then, in a Windows Powershell:<br>
 - COVER = ["pochette", "image", "cover", "artwork", "vignette", "fichier"]
 <br>→ Cover: [The name of the file + extension name] must be written.
 
-## Interface:
+## Interface
 - Can be open with "MP3_AutoTagger.exe"
 - Allows to choose a AUDIO file (music file), a IMAGE file (cover of the album)
 - Allows to add a new line of metadata
 - Click "Process" to change automatically the metadata of the audio files
 
-## Process:
+## Process
 The processing stages involve:<br>
 1- Matching of one title in the metadata with the name of an audio file<br>
 2- Changing the metadata of the audio file to the metadata information given by the user (through an .ods file or within the interface)<br>

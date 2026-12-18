@@ -64,13 +64,15 @@ The processing stages involve:<br>
 2- Changing the metadata of the audio file to the metadata information given by the user (through an .ods file or within the interface)<br>
 3- Placing the audio files in an organized environnement with directories such as:<br>
 
+```
 Music/<br>
 ├── Artist_1/<br>
-│<s><s><s>├── Album_1/<br>
-│<s><s><s>│<s><s><s>├── Song_1.mp3<br>
-│<s><s><s>│<s><s><s>└── Song_2.mp3<br>
-│<s><s><s>└── Album_2/<br>
-│<s><s><s><s><s><s>└── Song_1.mp3<br>
+│   ├── Album_1/<br>
+│   │   ├── Song_1.mp3<br>
+│   │   └── Song_2.mp3<br>
+│   └── Album_2/<br>
+│       └── Song_1.mp3<br>
 └── Artist_2/<br>
-<s><s><s>└── Album_1/<br>
-<s><s><s><s><s><s>└── Song_1.mp3<br>
+    └── Album_1/<br>
+        └── Song_1.mp3<br>
+```
